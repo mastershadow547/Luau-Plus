@@ -327,6 +327,3 @@ Notes: zero, NaN and infinite vectors never produce NaN results; functions retur
 - `EncodingModule` is the only module that touches a Roblox service, and it does so lazily and safely.
 - Contributions and bug reports are welcome. Please include a minimal reproduction and the Luau version you are using.
 
-## License
-
-Add your preferred license here (for example MIT).
